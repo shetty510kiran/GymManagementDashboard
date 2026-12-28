@@ -1,6 +1,6 @@
 # Gym Owner Management Console
 
-Full-stack gym management web application built for **Gym Management** (Dombivli East, Thane, Maharashtra) to manage members, subscriptions, fee dues, expenses, daily attendance, group classes, trial bookings, enquiries, and profit analytics.
+Full-stack gym management web application built for **Gym Management** to manage members, subscriptions, fee dues, expenses, daily attendance, group classes, trial bookings, enquiries, and profit analytics.
 
 ## Features
 
