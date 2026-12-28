@@ -1,0 +1,94 @@
+@import "tailwindcss";
+@import "@fontsource/sora/400.css";
+@import "@fontsource/sora/500.css";
+@import "@fontsource/sora/600.css";
+@import "@fontsource/sora/700.css";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --ink: #121316;
+  --primary: #F26A1B;
+  --primary-foreground: #FFFFFF;
+  --bg: #F7F6F3;
+  --surface: #FFFFFF;
+  --surface-muted: #EFECE6;
+  --border: #E8E6E0;
+  --text: #121316;
+  --text-muted: #66635B;
+  --paid: #1F9D6B;
+  --due-soon: #E8B30C;
+  --overdue: #D6403A;
+}
+
+.dark {
+  --ink: #121316;
+  --primary: #F26A1B;
+  --primary-foreground: #FFFFFF;
+  --bg: #0D0E10;
+  --surface: #16181D;
+  --surface-muted: #1F2229;
+  --border: #262932;
+  --text: #F5F5F4;
+  --text-muted: #9B9CA3;
+  --paid: #24B47B;
+  --due-soon: #F0BE1E;
+  --overdue: #E5534D;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: 'Sora', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overscroll-behavior-y: contain;
+  }
+
+  * {
+    border-color: var(--border);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+.pt-safe {
+  padding-top: env(safe-area-inset-top, 0px);
+}
+
+/* Custom scrollbar for clean dashboards */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(120, 118, 110, 0.25);
+  border-radius: 9999px;
+}
+
+@media print {
+  body {
+    background: #FFFFFF !important;
+    color: #121316 !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+  .print-break-inside-avoid {
+    break-inside: avoid;
+  }
+}
