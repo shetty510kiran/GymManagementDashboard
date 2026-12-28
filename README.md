@@ -95,7 +95,7 @@ SQL_ADMIN_USER=
 SQL_ADMIN_PASSWORD=
 ```
 
-You also need a valid `firebase-applet-config.json` in the project root with your Firebase web app config (`projectId`, `apiKey`, `authDomain`, etc.) for Google sign-in and server-side ID token verification.
+Copy `firebase-applet-config.example.json` to `firebase-applet-config.json` in the project root and populate it with your Firebase web app config (`projectId`, `apiKey`, `authDomain`, etc.) for Google sign-in and server-side ID token verification. `firebase-applet-config.json` is listed in `.gitignore` so it is not committed to GitHub.
 
 ## Getting Started
 
